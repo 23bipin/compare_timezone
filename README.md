@@ -2,6 +2,8 @@
 
 A browser-based time zone comparison tool built with Next.js. Compare up to four cities side-by-side using interactive analog clocks, see the time offset between them, and visualize their locations on a world map.
 
+https://compare-timezone.vercel.app/
+
 ## Features
 
 - Compare 2–4 cities at once with draggable analog clocks

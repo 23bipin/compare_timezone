@@ -11,7 +11,7 @@
     "@types/luxon": "^3.7.1",
     "framer-motion": "^12.40.0",
     "luxon": "^3.7.2",
-    "next": "16.2.6",
+    "next": "^16.5.1",
     "prop-types": "^15.8.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",
@@ -26,10 +26,9 @@
     "typescript": "^5"
   },
   "overrides": {
-  "react-simple-maps": {
-    "react": "$react",
-    "react-dom": "$react-dom"
+    "react-simple-maps": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
   }
 }
-}
-
